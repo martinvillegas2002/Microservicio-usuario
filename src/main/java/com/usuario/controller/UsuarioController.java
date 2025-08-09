@@ -64,6 +64,12 @@ public class UsuarioController {
         return usuarioService.eliminarHogar(rut, id);
     }
 
+// PRUEBA PRUEBA PRUEBAAAAAA
+    @GetMapping("/qa-test")
+public String qaTest() {
+    return "Endpoint de prueba para QA funcionando";
+}
+
 
 }
 
